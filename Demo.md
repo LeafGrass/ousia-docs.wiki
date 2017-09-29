@@ -1,4 +1,3 @@
-# Demo
 Things always look pretty good if they'd go with a demo:
 
 ## on boot
